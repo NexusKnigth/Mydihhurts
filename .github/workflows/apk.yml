@@ -16,31 +16,18 @@ jobs:
       - name: Instalar dependencias
         run: npm install --no-audit --no-fund
 
-      - name: Preparar juego Android
+      - name: Preparar juego offline
         run: |
-          npm install three@0.128.0 pako@2.1.0 @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7 --no-save --no-audit --no-fund
-
-          mkdir -p www/vendor www/css www/js www/data
-
-          cp node_modules/three/build/three.min.js www/vendor/
-          cp node_modules/pako/dist/pako.min.js www/vendor/
-
-          cp index.html www/
-          cp styles.css www/css/
-
-          cp main.js ui-menu.js www/js/
-          cp world-map.js atlas-assets.js war-data.js www/data/
-
-          cp naval-systems.js naval-expansion.js www/js/
-
+          npm run vendor
+          npm run build:mobile
           test -f www/index.html
           test -f www/js/main.js
 
       - name: Crear proyecto Android
-        run: |
-          npx cap init "Mundo 4399km" com.nexusnk.mundo --web-dir www
-          npx cap add android
-          npx cap sync android
+        run: npx cap add android
+
+      - name: Sincronizar Android
+        run: npx cap sync android
 
       - name: Compilar APK
         run: |
@@ -50,5 +37,5 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: mundo-apk
+          name: mundo-4399km-apk
           path: android/app/build/outputs/apk/debug/app-debug.apk
