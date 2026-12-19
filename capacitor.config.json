@@ -1,0 +1,8 @@
+{
+  "appId": "com.nexusnk.mundo",
+  "appName": "Mundo 4399km",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

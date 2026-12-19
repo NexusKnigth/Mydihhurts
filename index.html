@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:,"><title>Mundo · 4.399 km</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="ui top"><span class="chip">Mundo 4.399 km · arrastra para mirar</span><span class="chip" id="st"></span><span class="chip" id="climateStatus">🌸 Primavera · despejado</span></div>
+<div class="ui bot"><button class="chip" id="spd"></button><button class="chip" id="vw"></button><button class="chip" id="walk">🚶 Caminar</button><button class="chip" id="tod">🌇</button><button class="chip" id="own">🏰 Reinos</button><button class="chip" id="cls_btn">🏳 Países</button><button class="chip" id="cty">🏙 Ciudad</button><button class="chip" id="int">🏠 Explorar</button><button class="chip" id="shipJump">🚢 Flota naval</button><button class="chip" id="climateBtn">🌦 Clima: despejado</button><button class="chip" id="seasonBtn">🌸 Primavera</button><button class="chip" id="qualBtn">🎨 Calidad</button><button class="chip" id="searchBtn">🔎 Buscar lugar</button><button class="chip" id="labBtn">🏷 Etiquetas</button><button class="chip" id="labSzBtn">🔠 Tamaño</button><button class="chip" id="infoBtn">📍 Fichas</button><button class="chip" id="renBtn">✏ Renombrar</button><button class="chip" id="photoBtn">📸 Modo foto</button><button class="chip" id="fpsBtn">📊 FPS</button><button class="chip" id="ambBtn">🔈 Ambiente</button><button class="chip" id="musBtn">🎶 Música</button></div>
+<div id="mm"><canvas id="mmc" width="320" height="320"></canvas><button class="chip" id="mmb">⤢</button></div>
+<div id="moveJoy" aria-label="Joystick de movimiento">
+  <div class="joy-ring"></div><span class="joy-arrow up">▲</span><span class="joy-arrow down">▼</span><span class="joy-arrow left">◀</span><span class="joy-arrow right">▶</span>
+  <div class="joy-knob" id="joyKnob"></div>
+</div>
+<div id="cl"><div id="clb"><div id="clh"><input id="cls" placeholder="Buscar país…" autocomplete="off"><button class="chip" id="clx" style="pointer-events:auto">✕</button></div><div id="cll"></div></div></div>
+<div id="ld">Generando el mundo…</div>
+
+<script src="data/world-map.js"></script>
+<script src="data/atlas-assets.js"></script>
+<script src="data/war-data.js"></script>
+<script src="data/extras.js"></script>
+<script src="data/historia.js"></script>
+<script src="data/historia-ciudades.js"></script>
+<script src="js/main.js"></script>
+<script src="js/ui-menu.js"></script>
+</body>
+</html>

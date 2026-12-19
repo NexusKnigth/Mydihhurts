@@ -1,0 +1,20 @@
+{
+  "name": "mundo-4399km",
+  "version": "1.0.0",
+  "description": "Mundo 3D de 4.399 km: terreno, reinos, ciudades, guerras y atlas geográfico (Three.js).",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve . -l 8080",
+    "vendor": "node scripts/vendor.js",
+    "build:mobile": "node scripts/build-mobile.js"
+  },
+  "devDependencies": {
+    "pako": "2.1.0",
+    "three": "0.128.0",
+    "@capacitor/cli": "^7.4.3"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  }
+}
